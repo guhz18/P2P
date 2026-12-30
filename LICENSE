@@ -1,21 +1,45 @@
-MIT License
+星触（MobileInput WiFi）非商业使用许可协议 1.0
 
-Copyright (c) 2026 guhz18
+版权所有 © 2026 guhz18
+项目主页 https://github.com/guhz18/P2P
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+一、适用范围
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+本协议适用于作者 guhz18 在本项目中按本协议发布并享有著作权的源代码、
+可执行程序、界面资源和文档，以下统称“本软件”。未明确授予的权利由作者保留。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+二、非商业许可
+
+在遵守本协议的前提下，作者授予你免费、非独占的许可，允许你为非商业目的
+下载、安装、运行、学习、复制、修改本软件，并免费分发原版或修改版。
+个人日常使用、非营利教学、非商业研究和社区交流均在许可范围内。
+
+分发本软件或其修改版时，须保留原有版权声明、完整的本协议和适用的第三方
+许可声明。分发修改版时，还须标明已作修改并简述主要改动，不得冒充作者的
+官方版本。修改或重新打包不会解除本协议对本软件的商业化限制。
+
+三、商业授权
+
+未经作者 guhz18 事先明确书面许可，任何个人或组织不得将本软件的全部或部分、
+原版或修改版用于商业化。商业化是指利用本软件或其功能直接或间接获取商业利益。
+以下是常见的商业化方式。
+
+1. 出售、出租、收费分发、付费下载、换名销售或有偿许可本软件。
+2. 将本软件集成、捆绑或预装到对外销售、出租或用于商业推广的产品或服务中。
+3. 基于本软件提供收费部署、定制开发、托管、订阅、技术支持等服务。
+4. 通过本软件中的广告、付费解锁、会员功能等方式变现。
+
+商业合作或授权申请请通过项目主页列出的方式联系作者，说明使用主体、用途
+及拟使用的范围。商业使用须遵守作者另行书面授权的条件。打赏、付款备注、
+添加好友或提交申请本身均不构成商业授权。
+
+四、其他权利与既有许可
+
+第三方组件及另有许可声明的内容适用各自的许可。本协议不改变此前按其他
+许可发布的版本已经授予的权利，也不限制适用法律明确允许的使用。
+
+五、许可终止及免责声明
+
+违反本协议时，本协议授予你的许可自动终止，你须停止依赖该许可进行的使用
+和分发。本软件按现状提供。在适用法律允许的范围内，作者不提供明示或默示
+担保，亦不对因使用或无法使用本软件而造成的损失承担责任。
