@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no,viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline';img-src 'self' data:"
+    />
+    <title>星触</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="phone">
+    <canvas id="ambient"></canvas>
+    <main id="home">
+      <div class="bar">
+        <div id="logo"></div>
+        <button id="effects" title="粒子特效"></button>
+      </div>
+      <div class="pairPhone">
+        <div>
+          <div id="linkState" class="label"></div>
+          <h2 id="computer"></h2>
+          <small id="linkTip"></small>
+        </div>
+        <button id="scan"></button>
+      </div>
+      <div class="heading">
+        <h2>选择功能</h2>
+        <button id="haptics"></button>
+      </div>
+      <div id="tiles" class="tiles"></div>
+    </main>
+    <main id="remote" hidden>
+      <div class="bar"><button id="back"></button><b id="modeTitle"></b><span id="latency"></span></div>
+      <div id="stage"></div>
+    </main>
+    <div id="toast" hidden></div>
+    <script src="shared.js"></script>
+    <script src="phone.js"></script>
+  </body>
+</html>
